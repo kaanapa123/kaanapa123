@@ -1,7 +1,8 @@
-Merhaba, ben Kaan 
-Hedeflerim: Her gün bir commit
-iletişim: 032590035@ogr.uludag.edu.tr
+Merhaba, ben Kaan   
 
+Hedeflerim: Her gün bir commit 
+
+iletişim: 032590035@ogr.uludag.edu.tr
 <!--
 **kaanapa123/kaanapa123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
